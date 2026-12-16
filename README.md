@@ -3,7 +3,7 @@
 a minimal, full-screen browser startpage featuring a cloudscape background.
 
 <p align="center">
-  <img src="nubes-readme.mp4" alt="nubes preview" width="100%">
+  <img src="nubes-preview.gif" alt="nubes preview" width="100%">
 </p>
 
 ## features
